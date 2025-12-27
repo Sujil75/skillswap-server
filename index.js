@@ -12,7 +12,7 @@ app.use(express.json())
 app.use(cors())
 
 // Connecting DB
-mongoose.connect(process.env.MONGO_URL)
+mongoose.connect(process.env.MONGO_URI)
 .then(() => console.log('Connected to MongoDB Compass'))
 .catch(err => console.log('Connection error: ', err.message))
 
